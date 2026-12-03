@@ -1,3 +1,11 @@
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./licenses/brief-logo-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./licenses/brief-logo.svg">
+    <img alt="BRIEF — Baseline Rights, Intent, and Explanation File" src="./licenses/brief-logo.svg" width="320">
+  </picture>
+</p>
+
 > **SOURCE CODE DISCLOSURE NOTICE:**
 > - **Choose `MIT` or `Apache-2.0`:** You **CAN** use and modify this code **without showing your source code**.
 > - **Choose `GPL-3.0`:** You **MUST show your source code** if you modify, change, and distribute this software.
@@ -5,6 +13,7 @@
 # BRIEF — Baseline Rights, Intent, & Explanation File
 **Spec Version:** BRIEF-1.0  
 **Project:** FlipperDevice  
+**Copyright:** Copyright (c) 2026 Nostalgintosh  
 **Available License Tracks:** `MIT` | `Apache-2.0` | `GPL-3.0-only`  
 **SPDX Expression:** `MIT OR Apache-2.0 OR GPL-3.0-only`  
 **Governing Legal Text:** See `/licenses/` directory
@@ -100,3 +109,5 @@ Reviewed by / date:     ____________________________
 * **Gradle wrapper:** `gradlew`, `gradlew.bat` and `gradle/wrapper/gradle-wrapper.jar` are part of Gradle and remain under Gradle's own license (Apache-2.0), whichever track you choose for the rest of the project.
 * **Snapshot archive:** `FlipperDevice-upload.zip` is an earlier snapshot of this repository, released under MIT (with the Silkscreen font under OFL-1.1, as above).
 * **Third-party dependencies:** AndroidX and Jetpack Compose (Apache-2.0) and JSch (`com.github.mwiede:jsch`, BSD-3-Clause) are fetched by Gradle at build time, not bundled here.
+* **Trademarks:** "Flipper Zero" is a trademark of Flipper Devices Inc. This project is an independent companion project and is not affiliated with or endorsed by Flipper Devices Inc.
+
