@@ -11,12 +11,15 @@
 > - **Choose `GPL-3.0`:** You **MUST show your source code** if you modify, change, and distribute this software.
 
 # BRIEF — Baseline Rights, Intent, & Explanation File
-**Spec Version:** BRIEF-1.0  
 **Project:** FlipperDevice  
+**Source Revision:** [`a36f9cfdef56`](https://github.com/Nostalgintosh/FlipperDevice/tree/a36f9cfdef56ae563c1fd04bedb1358d06b63b7d)  
+**Version (Flipper Launcher (Android)):** [`1.0`](https://github.com/Nostalgintosh/FlipperDevice/blob/a36f9cfdef56ae563c1fd04bedb1358d06b63b7d/Flipper%20Launcher/app/build.gradle.kts#L15)  
+**Version (HackerBoard (Android)):** [`1.0`](https://github.com/Nostalgintosh/FlipperDevice/blob/a36f9cfdef56ae563c1fd04bedb1358d06b63b7d/HackerBoard/app/build.gradle.kts#L15)  
 **Copyright:** Copyright (c) 2026 Nostalgintosh  
 **Available License Tracks:** `MIT` | `Apache-2.0` | `GPL-3.0-only`  
 **SPDX Expression:** `MIT OR Apache-2.0 OR GPL-3.0-only`  
-**Governing Legal Text:** See `/licenses/` directory
+**Governing Legal Text:** [Repository notice](https://github.com/Nostalgintosh/FlipperDevice/blob/a36f9cfdef56ae563c1fd04bedb1358d06b63b7d/LICENSE) | [MIT](https://github.com/Nostalgintosh/FlipperDevice/blob/a36f9cfdef56ae563c1fd04bedb1358d06b63b7d/licenses/MIT.txt) | [Apache-2.0](https://github.com/Nostalgintosh/FlipperDevice/blob/a36f9cfdef56ae563c1fd04bedb1358d06b63b7d/licenses/APACHE-2.0.txt) | [GPL-3.0-only](https://github.com/Nostalgintosh/FlipperDevice/blob/a36f9cfdef56ae563c1fd04bedb1358d06b63b7d/licenses/GPL-3.0.txt)  
+**Third-Party Notices:** [Silkscreen font OFL-1.1](https://github.com/Nostalgintosh/FlipperDevice/blob/a36f9cfdef56ae563c1fd04bedb1358d06b63b7d/Flipper%20Launcher/licenses/Silkscreen-OFL.txt)
 
 ---
 
