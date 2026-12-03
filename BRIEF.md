@@ -1,8 +1,8 @@
 # BRIEF — Baseline Rights, Intent, & Explanation File
-**Spec Version:** BRIEF-1.0
-**Project:** FlipperDevice
-**Available License Tracks:** `MIT` | `Apache-2.0` | `GPL-3.0-only`
-**SPDX Expression:** `MIT OR Apache-2.0 OR GPL-3.0-only`
+**Spec Version:** BRIEF-1.0  
+**Project:** FlipperDevice  
+**Available License Tracks:** `MIT` | `Apache-2.0` | `GPL-3.0-only`  
+**SPDX Expression:** `MIT OR Apache-2.0 OR GPL-3.0-only`  
 **Governing Legal Text:** See `/licenses/` directory
 
 ---
