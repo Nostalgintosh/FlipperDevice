@@ -1,5 +1,7 @@
 # FlipperDevice
 
+[![BRIEF: Multi-Licensed](https://img.shields.io/badge/BRIEF-Multi--Licensed%20%7C%20Choose%20Track-007EC6?style=flat-square)](./BRIEF.md)
+
 FlipperDevice is an Android-based companion stack for turning a Galaxy A11 into
 a focused Flipper Zero-style field device. It combines a terminal-first home
 screen, a programmer-oriented soft keyboard, and ADB tooling for configuring a
@@ -190,6 +192,10 @@ Do not disable core Android or Google packages without understanding the impact.
 The documented safe path keeps compatibility-critical packages installed.
 
 ## License
+
+> **SOURCE CODE DISCLOSURE NOTICE:**
+> - **Choose `MIT` or `Apache-2.0`:** You **CAN** use and modify this code **without showing your source code**.
+> - **Choose `GPL-3.0`:** You **MUST show your source code** if you modify, change, and distribute this software.
 
 This project is multi-licensed under **[MIT / Apache-2.0 / GPL-3.0]** (choose the track that fits your use case).
 
